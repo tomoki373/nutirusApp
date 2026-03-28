@@ -1,0 +1,8 @@
+### Get foods by name
+GET http://localhost:3000/foods?name=バナナ
+
+### Get foods by nutrient and min
+GET http://localhost:3000/foods?nutrient=protein&min=5
+
+### Get food detail by id (set id from previous response)
+GET http://localhost:3000/foods/{{foodId}}
