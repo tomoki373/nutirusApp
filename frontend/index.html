@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutrius Foods</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <h1>Nutrius Foods</h1>
+          <p class="subtitle">Search foods and see nutrients.</p>
+        </div>
+        <span class="badge">API: http://localhost:3000</span>
+      </header>
+
+      <section class="panel">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="banana" />
+        </div>
+        <div class="field">
+          <label for="nutrient">Nutrient</label>
+          <input id="nutrient" type="text" placeholder="protein" />
+        </div>
+        <div class="field">
+          <label for="min">Min</label>
+          <input id="min" type="number" min="0" step="0.1" placeholder="5" />
+        </div>
+        <div class="actions">
+          <button id="searchByName">Search by name</button>
+          <button id="searchByNutrient">Search by nutrient</button>
+          <button id="clear">Clear</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="status" id="status">Ready.</div>
+        <div class="content">
+          <div class="list">
+            <h2>Results</h2>
+            <ul id="results"></ul>
+          </div>
+          <div class="detail">
+            <h2>Detail</h2>
+            <div id="detail">Select a food to see details.</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

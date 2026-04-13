@@ -1,5 +1,5 @@
 ### Get foods by name
-GET http://localhost:3000/foods?name=バナナ
+GET http://localhost:3000/foods?name=apple
 
 ### Get foods by nutrient and min
 GET http://localhost:3000/foods?nutrient=protein&min=5
